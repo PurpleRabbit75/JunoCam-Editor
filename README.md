@@ -23,7 +23,7 @@ git clone https://github.com/PurpleRabbit75/JunoCam-Editor.git
 
 ```shell
 cd ~/Documents/SomeConvenientFolder/JunoCam-Editor/
-python3 jce.py --args
+python3 jce.py "filename.png" --args
 ```
 
 ### Valid Arguments
