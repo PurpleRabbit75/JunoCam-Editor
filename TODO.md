@@ -4,7 +4,13 @@
 
 - Sharpening Algorithm
 
-- Algorithm to detect and remove brightly colored radiation artifacts, as present in `.\17661-ImageSet\ImageSet\JNCE_2025127_72C00028_V01-mapprojected.png` when you zoom way in. They're usually only a pixel wide and a few long
+- Algorithm to detect and remove brightly colored radiation artifacts, as present in `.\17661-ImageSet\ImageSet\JNCE_2025127_72C00028_V01-mapprojected.png` when you zoom way in. They're usually only a pixel or so wide and a few long
+
+    * They seem to be present in CMY colors...?
+
+    * The yellow noise is also present just more hidden
+
+    * The intensity of each pixel in a cluster varies a TON with no discernible relation to the ones beside it
 
 - Algorithm to detect stripes and normalize all the color averages to about the same over a wide enough area. 
 
