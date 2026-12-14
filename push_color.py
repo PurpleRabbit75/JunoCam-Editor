@@ -1,17 +1,5 @@
 import numpy as np
 
-# def push_color(arr: np.ndarray, push_factor: int, rgb_index: int, skip_black: bool) -> np.ndarray:
-#     channel = arr[..., rgb_index].astype(np.int16)
-#     widened = np.where((channel != 255 and skip_black) or True, channel + push_factor, channel)
-#     arr[..., rgb_index] = np.clip(widened, 0, 255)
-#     return arr
-
-# def push_color(arr: np.ndarray, push_factor: int, rgb_index: int, skip_black: bool) -> np.ndarray:
-#     bigger_ints = arr[..., rgb_index].astype(np.int16)
-#     for i in range(np.size(arr, 3)):
-#         if not (arr[..., i] == 255 and skip_black):
-#             arr[..., i] = arr[..., i] + push_factor
-#     arr[..., rgb_index] = np.clip(arr[..., rgb_index], 0, 255)
 
 def push_color(arr: np.ndarray, push_factor: int, rgb_index: int, skip_black: bool) -> np.ndarray:
     arr[..., rgb_index] = arr[..., rgb_index] + push_factor      # Bump up all values of the color specified by rgb_index by adding push_factor
