@@ -4,6 +4,8 @@
 
 - Sharpening Algorithm
 
+    * Scaling seems to be good for this
+
 - Algorithm to detect and remove brightly colored radiation artifacts, as present in `.\17661-ImageSet\ImageSet\JNCE_2025127_72C00028_V01-mapprojected.png` when you zoom way in. They're usually only a pixel or so wide and a few long
 
     * They seem to be present in CMY colors...?
@@ -36,3 +38,8 @@
     * A _bunch_ of CLI flags in the correct order? 
 
     * Something else...?
+
+
+## Extended Processing Functionality
+
+- Add a general scale that applies to all colors at once
