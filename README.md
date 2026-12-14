@@ -30,8 +30,8 @@ python3 jce.py "filename.png" --args
 
 ### Valid Arguments
 
-| Argument | Flag | Effect                       |
-|----------|------|------------------------------|
-|`--help`  |`-h`  | Print help text              |
-|`--output`|`-o`  | Specify path to output file  |
-<!-- | Linux    |`--help`  | `apt install`    | -->
+| Argument      | Flag | Effect                                 |
+|---------------|------|----------------------------------------|
+|`--help`       |`-h`  | Print help text                        |
+|`--output`     |`-o`  | Specify path to output file            |
+|`--no-display` |N/A   | Disable popup display of edited image  |
