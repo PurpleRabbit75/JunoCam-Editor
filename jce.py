@@ -4,6 +4,7 @@
 import argparse
 from imagelib import *
 from push_color import *
+from scale_color import *
 
 # Define CLI syntax
 parser = argparse.ArgumentParser(
@@ -22,7 +23,8 @@ print(args.verbose)
 print(args.output)
 
 l = load_to_list(args.filename)
-l = push_blue(l, 100, skip_black=False)
+# l = push_blue(l, 100, skip_black=False)
+l = scale_green(l, 4)
 img = send_to_img(l)
 img.format = "PNG"
 img.save("output.png" if args.output == None else args.output)
