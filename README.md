@@ -13,7 +13,7 @@ A tool to losslessly edit files from NASA's JunoCam https://www.missionjuno.swri
 
 ## Installing
 
-Git clone the repository into some suitable location on your computer. 
+Git clone this repository into some suitable location on your computer. In Terminal, run:
 
 Windows/Linux/MacOS:
 ```shell
@@ -36,6 +36,28 @@ python3 jce.py "filename.png" --args
 |`--output`     |`-o`  | Specify path to output file            |
 |`--no-display` |N/A   | Disable popup display of edited image  |
 |`--no-save`    |N/A   | Disable edited image to a file         |
+
+
+### Changing the Color Filter Options
+
+This is currently one of the biggest open questions in my development process. I don't yet have a fixed plan for my color filter interface! This is what I'm considering right now:
+
+1. I want it to be ordered. (+2, /3, +2) is very different from (+2, +2, /3)!
+
+2. I want duplicate operations to be permitted at different places in the program.
+
+3. Using an open standard would be nice. 
+
+Practically, if you want to use this right now, the best way is to edit your own local copy of `jce.py`. Scroll down to the bottom until you find the lines that start with `l=`. For example, some of them might look like:
+
+```python
+l = push_blue(l, -255)
+l = scale_blue(l, 4)
+```
+
+You can add as many of these lines consecutively after each other as you want. Currently, the valid functions are `push_red`, `push_green`, `push_blue`, `scale_red`, `scale_green`, and `scale_blue`. `push_` functions add the int parameter value to every pixel in the specified color. `scale_` functions multiply. 
+
+
 
 ## Internals
 
