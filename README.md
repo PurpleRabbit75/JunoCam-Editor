@@ -9,6 +9,8 @@ A tool to losslessly edit files from NASA's JunoCam https://www.missionjuno.swri
 
 - Pillow (if needed, install with `pip install pillow`)
 
+- Numpy (if needed, isntall with `pip install numpy`)
+
 ## Installing
 
 Git clone the repository into some suitable location on your computer. 
@@ -28,8 +30,8 @@ python3 jce.py "filename.png" --args
 
 ### Valid Arguments
 
-| Argument | Effect           |
-|----------|------------------|
-|`--help`  | Print help text  |
-<!-- | macOS    | `brew install`   |
-| Linux    | `apt install`    | -->
+| Argument | Flag | Effect                       |
+|----------|------|------------------------------|
+|`--help`  |`-h`  | Print help text              |
+|`--output`|`-o`  | Specify path to output file  |
+<!-- | Linux    |`--help`  | `apt install`    | -->
