@@ -13,8 +13,6 @@ parser = argparse.ArgumentParser(
     )
 
 parser.add_argument('filename', help="Path to a .png file to be processed")  
-parser.add_argument('-v', '--verbose',
-                    action='store_true')  # on/off flag
 parser.add_argument('-o', '--output', help="Path of the .png file to be exported. Defaults to ./output.png")
 parser.add_argument('--no-display', help = "Disable popup preview of the edited image", action='store_true')
 parser.add_argument('--no-save', help = "Disable saving the edited image to a file", action='store_true')
@@ -23,7 +21,7 @@ args = parser.parse_args()
 
 
 l = load_to_list(args.filename)
-# l = push_blue(l, 100, skip_black=False)
+l = push_blue(l, -255)
 l = scale_blue(l, 4)
 img = send_to_img(l)
 img.format = "PNG"
