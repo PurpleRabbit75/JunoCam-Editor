@@ -35,7 +35,7 @@ python3 jce.py "filename.png" --args
 |`--help`       |`-h`  | Print help text                        |
 |`--output`     |`-o`  | Specify path to output file            |
 |`--no-display` |N/A   | Disable popup display of edited image  |
-|`--no-save`    |N/A   | Disable edited image to a file         |
+|`--no-save`    |N/A   | Disable saving edited image to a file  |
 
 
 ### Changing the Color Filter Options
