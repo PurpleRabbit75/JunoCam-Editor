@@ -19,10 +19,14 @@ parser.add_argument('--no-save', help = "Disable saving the edited image to a fi
 args = parser.parse_args()
 
 
-
+# Load and process iamge into np arrays, then manipulate it.
 l = load_to_list(args.filename)
-l = push_blue(l, -255)
-l = scale_blue(l, 4)
+l = push_blue(l, -100)
+l = scale_blue(l, 0.25)
+# l = scale_green(l, 0.1)
+# Scaling seems to be better than pushing when the goal is sharper definition!
+
+# Save and/or display the image
 img = send_to_img(l)
 img.format = "PNG"
 if not args.no_save: img.save("output.png" if args.output == None else args.output)
