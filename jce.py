@@ -22,10 +22,11 @@ parser.add_argument('--no-save', help = "Disable saving the edited image to a fi
 
 args = parser.parse_args()
 
+# Load in the operations dictionary from the JSON file specified in the CLI arguments
 with open(args.operations, "r") as ops_file:
     operations_dict = json.load(ops_file)
 
-# Load and process iamge into np arrays, then manipulate it.
+# Load and process the image into np arrays, then manipulate it according to the parsed operations string.
 operations_str = translate_ops(operations_dict)
 l = load_to_list(args.image)
 exec(operations_str)
