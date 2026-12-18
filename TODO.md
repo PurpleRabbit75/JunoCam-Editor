@@ -29,15 +29,7 @@
 
 ## Non-Processing Functionality
 
-- Interface for the user to call each of the various tools in order
-
-    * ...Python file? 
-
-    * JSON? YAML?
-
-    * A _bunch_ of CLI flags in the correct order? 
-
-    * Something else...?
+- Boolean Option `--allow-unsafe-key-parsing` (requires [y/N] confirmation). Allow the user to submit whatever python string they want as a key and have it be executed. 
 
 
 ## Extended Processing Functionality

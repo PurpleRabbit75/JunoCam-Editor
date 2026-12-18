@@ -1,0 +1,8 @@
+[
+    {"push_red": 20},
+    {"push_green": -30},
+    {"push_blue": 250},
+    {"scale_red": 10},
+    {"scale_green": 0.2},
+    {"scale_blue": 4}
+]
