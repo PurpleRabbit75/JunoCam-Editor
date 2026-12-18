@@ -36,3 +36,6 @@ img = send_to_img(l)
 img.format = "PNG"
 if not args.no_save: img.save("output.png" if args.output == None else args.output)
 if not args.no_display: img.show()
+
+
+# python3 jce.py 17661-ImageSet\ImageSet\JNCE_2025127_72C00028_V01-mapprojected.png operations.json --no-save 
