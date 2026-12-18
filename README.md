@@ -1,5 +1,11 @@
 # JunoCam-Editor
-A tool to losslessly edit files from NASA's JunoCam https://www.missionjuno.swri.edu/junocam/processing
+A tool to losslessly apply custom filters and processing algorithms to files from NASA's JunoCam https://www.missionjuno.swri.edu/junocam/processing
+
+
+
+This project was built with &nbsp; [![No AI](https://www.aihonestybadge.com/badges/no-ai-small.svg)](https://www.aihonestybadge.com/no-ai-badge). This applies to code, docs, data files, examples, templates, and everything else in the project.
+
+Learn more about what this means at [https://www.aihonestybadge.com/no-ai-badge](https://www.aihonestybadge.com/no-ai-badge)
 
 ## Dependencies
 
